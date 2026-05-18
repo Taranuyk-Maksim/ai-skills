@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metro DI"
+  short_description: "Build and debug Metro dependency graphs"
+  default_prompt: "Use $metro-di to add or troubleshoot Metro dependency injection in a Kotlin project."
