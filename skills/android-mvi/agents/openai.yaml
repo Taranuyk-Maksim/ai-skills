@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android MVI"
+  short_description: "Move Compose logic into ViewModels"
+  default_prompt: "Use $android-mvi to refactor a Compose screen into ViewModel-driven MVI."
