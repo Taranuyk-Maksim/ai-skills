@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jetpack Compose"
+  short_description: "Build reusable Compose UI correctly"
+  default_prompt: "Use $jetpack-compose to build or review reusable Jetpack Compose UI."
