@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modular Architecture"
+  short_description: "Design clean API/impl modules"
+  default_prompt: "Use $modular-architecture to design a new module with clean architecture boundaries."
