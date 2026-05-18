@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gradle Convention Modules"
+  short_description: "Create build-logic convention plugins"
+  default_prompt: "Use $gradle-convention-modules to add a Gradle convention plugin for a new module type."
